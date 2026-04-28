@@ -1,0 +1,26 @@
+#emulator {
+  margin-top: 20px;
+}
+
+.phone {
+  background: #000;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+canvas {
+  image-rendering: pixelated;
+}
+
+.controls button {
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  background: #333;
+  color: white;
+}
+
+.controls button:active {
+  background: #555;
+}
